@@ -53,3 +53,8 @@ done
 
 echo "Configured APT mirrors"
 cat /etc/apt/apt-mirrors.txt
+
+echo "Configured APT repositories with priorities"
+if [[ -n $(is_ubuntu22) ]]; then
+    apt policy
+fi
